@@ -55,12 +55,12 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" />
 </p>
 
-### Hardware / Extra
+<!-- ### Hardware / Extra
 <p>
   <img src="https://img.shields.io/badge/IoT-0068B7?style=flat-square&logo=esphome&logoColor=white" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
-</p>
+</p> -->
 
 ---
 
@@ -68,7 +68,7 @@
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="100%">
       <h3><a href="https://radityaich.github.io/work/house-of-reservations">🏨 House of Reservations</a></h3>
       <p>Modern reservation system built with Next.js ecosystem, featuring seamless Stripe payment gateway integration.</p>
       <p>
@@ -76,14 +76,14 @@
         <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
       </p>
     </td>
-    <td width="50%">
+    <!-- <td width="50%">
       <h3><a href="https://radityaich.github.io/work/vision-ocr-integration">🔍 Vision OCR Integration</a></h3>
       <p>Architected background processing logic utilizing Google Vision OCR to resolve Purchase Order data accuracy issues.</p>
       <p>
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
         <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white" />
       </p>
-    </td>
+    </td> -->
   </tr>
   <tr>
     <td width="50%">
