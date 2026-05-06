@@ -68,7 +68,7 @@
 
 <table>
   <tr>
-    <td width="100%">
+    <td width="100%" colspan="2">
       <h3><a href="https://radityaich.github.io/work/house-of-reservations">🏨 House of Reservations</a></h3>
       <p>Modern reservation system built with Next.js ecosystem, featuring seamless Stripe payment gateway integration.</p>
       <p>
@@ -76,14 +76,6 @@
         <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
       </p>
     </td>
-    <!-- <td width="50%">
-      <h3><a href="https://radityaich.github.io/work/vision-ocr-integration">🔍 Vision OCR Integration</a></h3>
-      <p>Architected background processing logic utilizing Google Vision OCR to resolve Purchase Order data accuracy issues.</p>
-      <p>
-        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white" />
-      </p>
-    </td> -->
   </tr>
   <tr>
     <td width="50%">
