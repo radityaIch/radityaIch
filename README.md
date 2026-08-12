@@ -1,166 +1,99 @@
 <div align="center">
-  
-  <!-- Animated Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1C1D20&height=200&section=header&text=Rizky%20Aditya%20Ichwanto&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=55&descSize=18" />
 
-  <!-- Typing Animation -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Crafting+fluid+%26+end-to-end+digital+experiences;Laravel+%7C+NestJS+%7C+React+%7C+Vue+%7C+Next.js;No+half-measures.+Just+well-crafted+code." alt="Typing SVG" />
-  </a>
+# 👋 Rizky Aditya Ichwanto
 
-  <br><br>
+### Full-Stack Developer · Laravel · NestJS · React · Vue · Next.js
 
-  <!-- Social Badges -->
-  <a href="https://radityaich.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-1C1D20?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="mailto:raditya2678@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/rizky-aditya-ichwanto/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/_raditya.lib" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-1C1D20?style=for-the-badge&logo=google-chrome&logoColor=white)](https://radityaich.github.io/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raditya2678@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizky-aditya-ichwanto/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_raditya.lib)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radityaIch)
 
 </div>
 
-<br>
+---
+
+## 📖 Table of Contents
+
+- 🧠 [About](#-about)
+- 🛠 [Tech Stack](#-tech-stack)
+- 📌 [Featured Projects](#-featured-projects)
+- ✨ [Currently](#-currently)
+- 📫 [Connect](#-connect)
 
 ---
 
-## 🧠 The Mindset
+## 🧠 About
 
-> I am driven by a relentless commitment to continuous self-improvement and delivering complete, end-to-end solutions. I believe in finishing what I start — ensuring every architecture is solid and every bug is squashed. No half-measures, just thorough, well-crafted code that solves real problems from the ground up.
+> I build complete, end-to-end digital products — solid architecture, dead bugs, clean handoffs.
+> **No half-measures.** Just thorough, well-crafted code that solves real problems from the ground up.
 
 ---
 
-## 🛠 Arsenal
+## 🛠 Tech Stack
 
-### Backend & Core
+**Backend & Core**
 <p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Node.js-339939?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
-### Frontend & Frameworks
+**Frontend & Frameworks**
 <p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-<!-- ### Hardware / Extra
+**Tinkering**
 <p>
-  <img src="https://img.shields.io/badge/IoT-0068B7?style=flat-square&logo=esphome&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
-</p> -->
-
----
-
-## 📂 Featured Projects
-
-<table>
-  <tr>
-    <td width="100%" colspan="2">
-      <h3><a href="https://radityaich.github.io/work/house-of-reservations">🏨 House of Reservations</a></h3>
-      <p>Modern reservation system built with Next.js ecosystem, featuring seamless Stripe payment gateway integration.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://radityaich.github.io/work/bali-sun-rent-car">🚗 Bali Sun Rent Car</a></h3>
-      <p>High-performance digital vehicle rental platform built entirely from the ground up using Astro JS.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://radityaich.github.io/work/app-inspection-fixes">🔧 App Inspection & Fixes</a></h3>
-      <p>Led comprehensive audit, critical bug fixing, and data migration for an enterprise-scale inspection management app.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-> 🌐 **View all projects:** [radityaich.github.io](https://radityaich.github.io/)
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=radityaIch&theme=darkhub&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=4" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/IoT-0068B7?style=flat-square&logo=esphome&logoColor=white" alt="IoT" />
 </p>
 
 ---
 
-## 📊 Stats
+## 📌 Featured Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| 🏨 [house-of-reservations](https://radityaich.github.io/work/house-of-reservations) | reservation system + Stripe payments | `Next.js` · `Stripe` |
+| 🔍 [vision-ocr-integration](https://radityaich.github.io/work/vision-ocr-integration) | background OCR pipeline for purchase orders | `NestJS` · `Google Cloud` |
+| 🚗 [bali-sun-rent-car](https://radityaich.github.io/work/bali-sun-rent-car) | vehicle rental platform, built from scratch | `Astro` · `Vercel` |
+| 🔧 [app-inspection-fixes](https://radityaich.github.io/work/app-inspection-fixes) | audit, bug-fix, data migration for enterprise app | `Laravel` · `AWS` |
+
+> 🌐 Full case studies → [radityaich.github.io](https://radityaich.github.io/)
+
+---
+
+## ✨ Currently
+
+- 🛠 Building a typing-led portfolio site
+- 📚 Sharpening Vue 3 + Composition API patterns
+- 🌱 Learning Rust on weekends
+
+---
+
+## 📫 Connect
 
 <div align="center">
-  
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=radityaIch&show_icons=true&theme=dark&hide_border=true&bg_color=1C1D20&title_color=ffffff&text_color=ffffff&icon_color=ffffff&rank_icon=github" />
-  
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=radityaIch&layout=compact&theme=dark&hide_border=true&bg_color=1C1D20&title_color=ffffff&text_color=ffffff" />
 
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-1C1D20?style=for-the-badge&logo=google-chrome&logoColor=white)](https://radityaich.github.io/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raditya2678@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizky-aditya-ichwanto/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_raditya.lib)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radityaIch)
 
-<br>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=radityaIch&theme=dark&hide_border=true&background=1C1D20&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" />
 </div>
 
 ---
 
-## 🔥 Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=radityaIch&theme=github-compact&hide_border=true&bg_color=1C1D20&color=ffffff&line=ffffff&point=ffffff" />
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radityaIch/radityaIch/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/radityaIch/radityaIch/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/radityaIch/radityaIch/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-  [![Portfolio](https://img.shields.io/badge/Portfolio-1C1D20?style=for-the-badge&logo=google-chrome&logoColor=white)](https://radityaich.github.io/)
-  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raditya2678@gmail.com)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizky-aditya-ichwanto/)
-  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_raditya.lib)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radityaIch)
-
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1C1D20&height=100&section=footer" />
-</div>
+<sub align="center">crafted with markdown · 🤍</sub>
